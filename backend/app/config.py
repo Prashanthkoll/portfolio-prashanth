@@ -8,7 +8,8 @@ from pathlib import Path
 from dotenv import load_dotenv
 
 BASE_DIR = Path(__file__).resolve().parent.parent
-PROJECT_ROOT = BASE_DIR.parent
+# In Docker, data/profile.json lives directly under /app (BASE_DIR); locally it lives one level up.
+PROJECT_ROOT = BASE_DIR if (BASE_DIR / "data" / "profile.json").exists() else BASE_DIR.parent
 load_dotenv(PROJECT_ROOT / ".env")
 load_dotenv(BASE_DIR / ".env")
 

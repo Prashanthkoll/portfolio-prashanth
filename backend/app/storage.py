@@ -7,6 +7,7 @@ Supports:
 from __future__ import annotations
 
 import json
+import logging
 import sqlite3
 import time
 from collections import defaultdict, deque
@@ -14,6 +15,8 @@ from pathlib import Path
 from typing import Any
 
 from .config import settings
+
+logger = logging.getLogger("portfolio.storage")
 
 
 def is_postgres_url(url: str) -> bool:
@@ -40,8 +43,13 @@ class ContactStore:
     def __init__(self) -> None:
         self.use_pg = is_postgres_url(settings.database_url)
         self.pg_url = _normalize_pg_url(settings.database_url) if self.use_pg else ""
-        self.db_path = _sqlite_path()
+        self.db_path: Path | None = None
         self._init_schema()
+
+    def _ensure_sqlite_path(self) -> Path:
+        if self.db_path is None:
+            self.db_path = _sqlite_path()
+        return self.db_path
 
     def _pg_connect(self):
         import psycopg  # type: ignore
@@ -49,7 +57,7 @@ class ContactStore:
         return psycopg.connect(self.pg_url, connect_timeout=10)
 
     def _sqlite_connect(self) -> sqlite3.Connection:
-        return sqlite3.connect(self.db_path, timeout=10)
+        return sqlite3.connect(self._ensure_sqlite_path(), timeout=10)
 
     def _init_schema(self) -> None:
         if self.use_pg:
@@ -82,9 +90,11 @@ class ContactStore:
                             """
                         )
                     conn.commit()
+                logger.info("Storage backend ready: postgresql")
                 return
-            except Exception:
+            except Exception as exc:
                 # Never crash startup if cloud DB is temporarily unreachable; fall back cleanly
+                logger.warning("PostgreSQL init failed (%s); falling back to SQLite.", type(exc).__name__)
                 self.use_pg = False
 
         with self._sqlite_connect() as conn:
@@ -105,6 +115,7 @@ class ContactStore:
                 """
             )
             conn.commit()
+        logger.info("Storage backend ready: sqlite (%s)", self.db_path)
 
     def save_inquiry(self, payload: dict[str, Any]) -> int:
         args = (

@@ -9,6 +9,10 @@ services:
     envVars:
       - key: APP_ENV
         value: production
+      - key: DATA_DIR
+        value: /app/data
+      - key: RAG_STORAGE_DIR
+        value: /app/rag_storage
       - key: CORS_ORIGINS
         sync: false
       - key: DATABASE_URL
