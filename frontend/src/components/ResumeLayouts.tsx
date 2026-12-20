@@ -12,7 +12,8 @@ interface LayoutProps {
 function contactLine(profile: Profile, localPhone: string): string {
   const parts = [profile.location, profile.email];
   if (localPhone.trim()) parts.push(localPhone.trim());
-  parts.push("linkedin.com/in/kolla-prashanth", "github.com/Prashanthkoll");
+  const site = (profile.links.portfolio || "https://portfolio-prashanth-weld.vercel.app").replace(/^https?:\/\//, "");
+  parts.push(site, "linkedin.com/in/kolla-prashanth", "github.com/Prashanthkoll");
   return parts.join("  |  ");
 }
 
@@ -65,6 +66,7 @@ export function ResumeDocument({ profile, projects, localPhone, layout }: Layout
             <p>{profile.location}</p>
             <p>{profile.email}</p>
             {localPhone.trim() && <p>{localPhone.trim()}</p>}
+            <p>{(profile.links.portfolio || "https://portfolio-prashanth-weld.vercel.app").replace(/^https?:\/\//, "")}</p>
             <p>linkedin.com/in/kolla-prashanth</p>
             <p>github.com/Prashanthkoll</p>
           </div>

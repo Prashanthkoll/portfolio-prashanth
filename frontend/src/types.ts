@@ -13,6 +13,7 @@ export interface Profile {
   show_phone_publicly?: boolean;
   avatar: string;
   links: {
+    portfolio?: string;
     github: string;
     linkedin: string;
     ieee_publication: string;

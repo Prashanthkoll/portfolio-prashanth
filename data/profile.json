@@ -11,6 +11,7 @@
   "show_phone_publicly": false,
   "avatar": "/assets/profile.jpg",
   "links": {
+    "portfolio": "https://portfolio-prashanth-weld.vercel.app",
     "github": "https://github.com/Prashanthkoll",
     "linkedin": "https://www.linkedin.com/in/kolla-prashanth/",
     "ieee_publication": "https://ieeexplore.ieee.org/document/10561317"
