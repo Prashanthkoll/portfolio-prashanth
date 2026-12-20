@@ -1,0 +1,38 @@
+# Secrets & env
+.env
+.env.*
+!.env.example
+
+# Node / Frontend
+node_modules/
+dist/
+build/
+.next/
+coverage/
+*.log
+
+# Python / Backend
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.sqlite3
+*.db
+
+# RAG index & generated caches
+rag_storage/
+backend/rag_storage/
+
+# Large local media (keep posters & small demos only if intended)
+*.raw.mp4
+*.mov
+
+# Private / unredacted documents (never commit!)
+private_docs/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

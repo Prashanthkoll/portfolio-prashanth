@@ -1,0 +1,88 @@
+{
+  "services": [
+    {
+      "id": "frontend",
+      "key": "Frontend",
+      "title": "Frontend Engineering",
+      "tagline": "Fast, responsive React & TypeScript interfaces built to convert visitors and pass Core Web Vitals.",
+      "deliverables": [
+        "SaaS dashboards, landing pages & portfolios",
+        "Responsive Tailwind CSS, dark/light themes & motion",
+        "API integration, accessibility & SEO setup"
+      ],
+      "stack": ["React", "TypeScript", "Vite", "Tailwind CSS", "Framer Motion"],
+      "accent": "from-indigo-500 to-violet-500"
+    },
+    {
+      "id": "mobile",
+      "key": "Flutter Mobile",
+      "title": "Mobile Apps (Flutter)",
+      "tagline": "Cross-platform Android mobile applications proven across two paid industry internships.",
+      "deliverables": [
+        "Clean, responsive Flutter UI with Google Stitch design flow",
+        "Fast2SMS OTP login, sms_autofill, JWT auth & REST API integration",
+        "Real-time WebSocket chat, pagination & release APK/AAB builds"
+      ],
+      "stack": ["Flutter", "Android", "Dart", "REST APIs", "WebSockets"],
+      "accent": "from-fuchsia-500 to-pink-500"
+    },
+    {
+      "id": "backend",
+      "key": "Backend",
+      "title": "Backend & API Systems",
+      "tagline": "Secure, maintainable REST APIs engineered for multi-tenancy, concurrency safety, and scale.",
+      "deliverables": [
+        "Django / DRF, FastAPI or Laravel RESTful architecture",
+        "Multi-role OTP (Redis + Fast2SMS), JWT, OAuth & RBAC isolation",
+        "PostgreSQL / MySQL modeling, query tuning (N+1 fixes) & Swagger docs"
+      ],
+      "stack": ["Python", "Django", "DRF", "Redis", "PostgreSQL", "MySQL"],
+      "accent": "from-emerald-500 to-teal-500"
+    },
+    {
+      "id": "deployment",
+      "key": "Deployment",
+      "title": "Deployment & Reverse Proxy",
+      "tagline": "Production launches with Docker, Nginx reverse proxy, HTTPS, rate limiting, and CI/CD automation.",
+      "deliverables": [
+        "Docker Compose multi-service orchestration",
+        "Nginx / Caddy reverse proxy, TLS (Let's Encrypt) & headers",
+        "GitHub Actions CI/CD, healthchecks & log rotation"
+      ],
+      "stack": ["Docker", "Nginx", "Linux", "GitHub Actions", "SSL/TLS"],
+      "accent": "from-sky-500 to-cyan-500"
+    },
+    {
+      "id": "ai-rag",
+      "key": "AI / RAG",
+      "title": "AI Chatbots & LightRAG",
+      "tagline": "Grounded Gemini / OpenAI assistants using hybrid entity-graph + vector retrieval over your data.",
+      "deliverables": [
+        "Document/DB-grounded chat with pgvector & clickable citations",
+        "Admin chat access, booking flows & rate-limited SSE streaming",
+        "Prompt-injection guards & graceful offline fallbacks"
+      ],
+      "stack": ["LightRAG", "pgvector", "Graph RAG", "Gemini API", "FastAPI"],
+      "accent": "from-amber-500 to-orange-500"
+    },
+    {
+      "id": "end-to-end",
+      "key": "End-to-End MVP",
+      "title": "Full-Stack Product Launch",
+      "tagline": "One engineer owning web UI, Flutter mobile app, API backend, database, AI, and live deployment.",
+      "deliverables": [
+        "Architecture plan covering web, mobile & backend",
+        "Cohesive codebase with automated tests & CI/CD",
+        "Production launch, documentation & clean handover"
+      ],
+      "stack": ["React", "Flutter", "Django", "Docker", "Nginx"],
+      "accent": "from-indigo-500 to-emerald-500"
+    }
+  ],
+  "process_steps": [
+    { "step": "01", "title": "Discovery", "detail": "Clarify goals, scope, stack & delivery timeline." },
+    { "step": "02", "title": "Architecture", "detail": "Design API contracts, DB schema & UI flows." },
+    { "step": "03", "title": "Build & Test", "detail": "Iterative milestones with automated checks." },
+    { "step": "04", "title": "Deploy & Handover", "detail": "Docker, reverse proxy, SSL, docs & full ownership." }
+  ]
+}

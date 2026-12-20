@@ -1,0 +1,38 @@
+{
+  "_note": "Videos linked from Google Drive (set each file to 'Anyone with the link: Viewer' in Drive, or copy MP4 into media/ for self-hosted Nginx streaming).",
+  "videos": [
+    {
+      "id": "demo-shopesphere",
+      "title": "ShopeSphere — Django E-Commerce Demo",
+      "category": "Full-Stack",
+      "duration": "",
+      "url": "https://drive.google.com/file/d/1ha55iyyPh5krJDirHjctSZqjmko-cdpY/preview",
+      "poster": "",
+      "related_skills": ["Django", "Python", "HTML", "CSS", "JavaScript"],
+      "description": "End-to-end walkthrough of authentication, product catalog, cart, checkout, and order flow.",
+      "published": true
+    },
+    {
+      "id": "demo-fitness-api",
+      "title": "Fitness Studio Booking API & UI",
+      "category": "Backend",
+      "duration": "",
+      "url": "https://drive.google.com/file/d/1h_akBFUYb7pEBP1b-GElJOWScOwAN-oU/preview",
+      "poster": "",
+      "related_skills": ["Django", "DRF", "RESTful API Design", "Python"],
+      "description": "Live demo of class bookings, IST timezone handling, validation, and concurrency-safe locking.",
+      "published": true
+    },
+    {
+      "id": "demo-app-rewarding",
+      "title": "App Rewarding — Web Application Demo",
+      "category": "Backend",
+      "duration": "",
+      "url": "/media/app-rewarding.mp4",
+      "poster": "",
+      "related_skills": ["Django", "JWT Authentication", "RESTful API Design"],
+      "description": "Role-based access control, drag-and-drop uploads, automated points, and real-time analytics dashboard.",
+      "published": true
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "_note": "Keys match GitHub repo names (case-insensitive). Edit here so re-syncing never overwrites your curated details, videos, or featured flags.",
+  "repos": {
+    "shopesphere_django": {
+      "title": "ShopeSphere — Django E-Commerce Platform",
+      "description": "Full-stack Django e-commerce platform with authentication, dynamic cart, product filtering, order flow, demo-data seeding, and GitHub Actions CI.",
+      "category": "Full-Stack",
+      "featured": true,
+      "stack": ["Django", "Python", "PostgreSQL", "HTML/CSS", "JavaScript", "GitHub Actions"],
+      "metrics": ["Live on Vercel", "CI test workflow"],
+      "video_url": "https://drive.google.com/file/d/1ha55iyyPh5krJDirHjctSZqjmko-cdpY/preview",
+      "highlights": [
+        "Modular Django architecture with dedicated auth (authent) and store (base) apps",
+        "Dynamic cart, multi-step checkout, order management, and product filtering",
+        "Custom management command (seed_data) and GitHub Actions CI running tests on every push/PR"
+      ]
+    },
+    "habot-booking-api": {
+      "title": "HabotConnect — LSA Booking API",
+      "description": "Production-style backend for a Learning Support Assistant booking platform using Django 5.1, DRF, MySQL 8.0, payment webhooks, and GitHub Actions CI.",
+      "category": "Backend",
+      "featured": true,
+      "stack": ["Django 5.1", "DRF", "MySQL 8.0", "REST API", "GitHub Actions"],
+      "metrics": ["8 automated tests", "MySQL CI container"],
+      "video_url": "",
+      "highlights": [
+        "DRF generics + custom APIView webhook simulating payment gateway integration",
+        "Relational modeling for Parent, Skill, LSAProfile, BookingRequest, and Payment",
+        "GitHub Actions CI running the full test suite against a live MySQL 8.0 service container"
+      ]
+    },
+    "xlchess_hero": {
+      "title": "XLChess Hero — Interactive React Chess Platform",
+      "description": "Modern SaaS-style chess landing page built with React 19, Vite 8, Framer Motion, and chess.js featuring Play vs Computer (5 AI levels) and animated demos.",
+      "category": "Frontend",
+      "featured": true,
+      "stack": ["React 19", "Vite 8", "JavaScript", "Framer Motion", "chess.js"],
+      "metrics": ["Live on Vercel", "5 AI levels"],
+      "video_url": "",
+      "highlights": [
+        "Play vs Computer with 5 AI difficulty levels, move validation, undo, and position evaluation",
+        "Evergreen Game autoplay showcase with smooth Framer Motion animations",
+        "Responsive glassmorphism UI crafted across desktop, tablet, and mobile"
+      ]
+    },
+    "djangofitness_api": {
+      "title": "Fitness Studio Booking API",
+      "description": "Django 5.2 + DRF class-booking REST API with IST timezone handling, DB-level race-condition locking, validation, logging, and web UI.",
+      "category": "Backend",
+      "featured": true,
+      "stack": ["Django 5.2", "DRF", "SQLite", "REST API", "Python"],
+      "metrics": ["Concurrency safe", "IST timezone aware"],
+      "video_url": "https://drive.google.com/file/d/1h_akBFUYb7pEBP1b-GElJOWScOwAN-oU/preview",
+      "highlights": [
+        "Database-level locking prevents overbooking under concurrent class reservations",
+        "Full IST (Asia/Kolkata) schedule handling, input validation, and structured logging",
+        "Includes both REST API endpoints and a clean web interface"
+      ]
+    },
+    "appreward": {
+      "title": "App Rewarding — Web Application",
+      "description": "Django web app with role-based access control (RBAC), JWT-secured REST API, drag-and-drop uploads, automated points, and analytics dashboard.",
+      "category": "Backend",
+      "featured": true,
+      "stack": ["Django", "DRF", "JWT", "PythonAnywhere"],
+      "metrics": ["100% test coverage", "RBAC + JWT"],
+      "url": "https://gitlab.com/prashanth1943928/appreward-task",
+      "video_url": "/media/app-rewarding.mp4",
+      "highlights": [
+        "Role-based access control (RBAC) and REST API secured with JWT authentication",
+        "Drag-and-drop uploads, automated point calculation, and real-time analytics dashboard"
+      ]
+    },
+    "pubmed-paper-fetcher": {
+      "title": "PubMed Paper Fetcher — CLI Research Tool",
+      "description": "Python 3.12 + Poetry CLI utility that fetches PubMed papers, extracts industry-affiliated authors and contact emails, and exports structured CSV.",
+      "category": "AI & Data",
+      "featured": false,
+      "stack": ["Python 3.12", "Poetry", "CLI", "PubMed API", "CSV"],
+      "metrics": ["Packaged with Poetry", "CSV export"],
+      "highlights": [
+        "Filters company-affiliated authors and corresponding author emails automatically",
+        "Clean modular package layout (fetch.py, cli.py, pyproject.toml)"
+      ]
+    },
+    "ecomall": {
+      "title": "ECOMALL — E-Commerce Web App",
+      "description": "Python/Django e-commerce web application deployed live on Vercel.",
+      "category": "Full-Stack",
+      "featured": false,
+      "stack": ["Python", "Django", "Vercel"],
+      "metrics": ["Live on Vercel"]
+    },
+    "student_management_system": {
+      "title": "Student Management System",
+      "description": "Web-based student records and management application deployed live on Vercel.",
+      "category": "Full-Stack",
+      "featured": false,
+      "stack": ["Python", "Django", "Vercel"],
+      "metrics": ["Live on Vercel"]
+    },
+    "rest-api": {
+      "title": "REST API Practice Suite",
+      "description": "Python RESTful API implementation exploring CRUD design and serialization patterns.",
+      "category": "Backend",
+      "featured": false,
+      "stack": ["Python", "REST API"]
+    },
+    "a2z_dsa_coursesheet": {
+      "title": "A2Z DSA Course Sheet (Python)",
+      "description": "Data Structures and Algorithms problem solutions organized in Python.",
+      "category": "Practice",
+      "featured": false,
+      "stack": ["Python", "DSA"]
+    },
+    "ecom": {
+      "title": "Ecom Prototype",
+      "description": "Early Python e-commerce prototype.",
+      "category": "Full-Stack",
+      "featured": false,
+      "stack": ["Python"]
+    },
+    "my-django-portfolio": {
+      "title": "Django Portfolio (v1)",
+      "description": "Earlier portfolio iteration built with Django templates and HTML/CSS.",
+      "category": "Frontend",
+      "featured": false,
+      "stack": ["Django", "HTML", "CSS"]
+    },
+    "my-portfolio-html-css-js": {
+      "title": "Portfolio Site (HTML/CSS/JS)",
+      "description": "Responsive personal portfolio built with vanilla HTML, CSS, and JavaScript.",
+      "category": "Frontend",
+      "featured": false,
+      "stack": ["HTML", "CSS", "JavaScript"]
+    },
+    "daily_learning_updates": {
+      "title": "Daily Learning Logs",
+      "description": "Structured notes documenting MySQL, Laravel, debugging, and backend setup progress.",
+      "category": "Practice",
+      "featured": false,
+      "stack": ["Laravel", "MySQL"]
+    },
+    "prashanthkoll": {
+      "title": "GitHub Profile README",
+      "category": "Profile",
+      "featured": false
+    },
+    "prashanthkolla": {
+      "title": "GitHub Profile README (Alt)",
+      "category": "Profile",
+      "featured": false
+    },
+    "web3": {
+      "title": "Web UI Exercise 3",
+      "category": "Practice",
+      "featured": false,
+      "stack": ["HTML", "CSS"]
+    },
+    "web2": {
+      "title": "Web UI Exercise 2",
+      "category": "Practice",
+      "featured": false,
+      "stack": ["HTML", "CSS"]
+    },
+    "firstwebsite": {
+      "title": "First Website",
+      "category": "Practice",
+      "featured": false,
+      "stack": ["HTML", "CSS"]
+    }
+  },
+  "resume_only_highlights": [
+    {
+      "id": "petcare-saas",
+      "repo_name": "PetCare",
+      "title": "PetCare — Multi-Tenant Django SaaS Platform",
+      "description": "Multi-tenant service-management SaaS with per-company data isolation, JWT/social auth, booking & scheduling, billing, Docker, and CI/CD.",
+      "category": "Full-Stack",
+      "featured": true,
+      "is_fork": false,
+      "archived": false,
+      "language": "Python",
+      "topics": ["multi-tenant", "saas", "docker", "jwt"],
+      "stack": ["Django", "DRF", "Docker", "JWT", "PostgreSQL", "CI/CD"],
+      "stars": 0,
+      "forks": 0,
+      "url": "https://github.com/Prashanthkoll",
+      "homepage": "",
+      "video_url": "",
+      "highlights": [
+        "Per-company multi-tenant data isolation with JWT and social authentication",
+        "Booking & scheduling engine, service catalog, user/pet profiles, employee management, and billing",
+        "Containerized with Docker and CI/CD pipeline for automated testing and deployment"
+      ],
+      "metrics": ["Multi-tenant SaaS", "Docker + CI/CD"],
+      "architecture_key": "petcare",
+      "updated_at": "2026-01",
+      "readme_excerpt": "Multi-tenant Django SaaS platform with per-company data isolation, JWT/social auth, booking & scheduling, billing, Docker, and CI/CD.",
+      "private_or_external": true
+    },
+    {
+      "id": "safeguarding-journeys",
+      "repo_name": "Safeguarding-Journeys",
+      "title": "Safeguarding Journeys — Driver Monitoring System",
+      "description": "IEEE-published Raspberry Pi & OpenCV driver safety system achieving 97% real-time fatigue detection accuracy with facial recognition, alcohol sensors, and GPS.",
+      "category": "Embedded/CV",
+      "featured": true,
+      "is_fork": false,
+      "archived": false,
+      "language": "Python",
+      "topics": ["ieee", "opencv", "raspberry-pi", "safety"],
+      "stack": ["Raspberry Pi", "Python", "OpenCV", "Sensors", "GPS"],
+      "stars": 0,
+      "forks": 0,
+      "url": "https://ieeexplore.ieee.org/document/10561317",
+      "homepage": "https://ieeexplore.ieee.org/document/10561317",
+      "video_url": "",
+      "highlights": [
+        "Real-time fatigue detection achieving 97% accuracy on Raspberry Pi",
+        "Integrated facial recognition, alcohol sensors, and GPS tracking into a single embedded safety pipeline",
+        "Published in IEEE Xplore Digital Library — International Conference on Smart Systems"
+      ],
+      "metrics": ["97% accuracy", "IEEE Xplore"],
+      "architecture_key": "safeguarding",
+      "updated_at": "2024-05",
+      "readme_excerpt": "B.Tech final-year project published in IEEE Xplore (document 10561317). Raspberry Pi driver monitoring system achieving 97% accuracy in real-time fatigue detection with facial recognition, alcohol sensors, and GPS tracking.",
+      "private_or_external": true
+    }
+  ]
+}

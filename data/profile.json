@@ -1,0 +1,172 @@
+{
+  "name": "Kolla Prashanth",
+  "headline": "Software Developer | Full-Stack, Mobile (Flutter) & AI Engineer",
+  "subheadline": "Python / Django / React / Flutter / RAG",
+  "location": "Bangalore, India",
+  "availability": "Immediate Joiner · Open to Full-Time Roles & Freelance Projects",
+  "immediate_joiner": true,
+  "resume_url": "",
+  "email": "prashanthkolla2003@gmail.com",
+  "phone": "",
+  "show_phone_publicly": false,
+  "avatar": "/assets/profile.jpg",
+  "links": {
+    "github": "https://github.com/Prashanthkoll",
+    "linkedin": "https://www.linkedin.com/in/kolla-prashanth/",
+    "ieee_publication": "https://ieeexplore.ieee.org/document/10561317"
+  },
+  "github_username": "Prashanthkoll",
+  "summary": "Full-stack, mobile (Flutter), and AI engineer with two paid internships building Python/Django, React, Flutter (Android), PHP Laravel, and PostgreSQL applications. Shipped multi-role Fast2SMS OTP auth with Redis caching, Android sms_autofill, real-time WebSockets (Chatify/Sanctum), Admin approval/ID-proof workflows, API optimization (N+1 queries, double-booking fixes, pagination), Docker/Nginx reverse-proxy deployment, and production LightRAG + pgvector chatbots. Published IEEE researcher featured in newspaper coverage.",
+  "skills": {
+    "Languages": ["Python", "JavaScript", "SQL", "C (basic)"],
+    "Backend & Frameworks": ["Django", "Django REST Framework", "RESTful API Design", "JWT Authentication", "PHP Laravel", "WebSockets (Pusher/Chatify)", "Google OAuth"],
+    "Frontend & Mobile": ["React", "Flutter (Android)", "HTML", "CSS"],
+    "Databases": ["PostgreSQL", "pgvector", "Redis", "MySQL", "MongoDB", "SQL"],
+    "AI / LLM": ["Chatbot Development", "RAG", "Advanced RAG Patterns", "LightRAG", "Graph RAG", "Gemini API", "OpenAI API", "OpenCV"],
+    "Tools & DevOps": ["Git", "GitHub", "Docker", "CI/CD Pipelines", "Linux", "Nginx / Reverse Proxy", "Postman", "Fast2SMS OTP", "Google Stitch"],
+    "AI-Assisted Dev Tools": ["Claude.ai", "ChatGPT", "Gemini AI", "GitHub Copilot", "Google Antigravity IDE"]
+  },
+  "experience": [
+    {
+      "role": "Full Stack Developer Intern",
+      "company": "Innovyx Tech Labs",
+      "location": "Bangalore",
+      "period": "Sep 2026 – Dec 2026",
+      "last_working_day": "2026-12-17",
+      "certificate_url": "https://drive.google.com/file/d/1HCRPebiMaOlccQvKRqErFb8AdUecdws3/view",
+      "cert_label": "Intern Certificate",
+      "paid": true,
+      "docs_on_request": true,
+      "focus_tags": ["Flutter (Android)", "Django", "React", "LightRAG + pgvector", "Redis + Fast2SMS OTP"],
+      "highlights": [
+        "Built the EcoPacha Delivery App (Flutter + Django + React Admin): multi-role Fast2SMS OTP login, isolated Redis OTP cache (DB 2), rate limiting, Android sms_autofill, role-isolated blocking/deletion, and web /account-deletion",
+        "Shipped Admin Delivery Approvals with verified ID proof lock, Admin Upload/Replace ID management, active-order in-flight guards, instant Order Details (select_related/prefetch_related), pagination, CustomDateRangePicker, and Google Stitch UI",
+        "Built the production Innovyx website AI Chatbot using LightRAG + PostgreSQL pgvector (admin chat access, pricing, consultation booking, mobile-responsive UI)",
+        "Merged Users/Rooms/Bookings Django apps (fixing double-booking & N+1 queries), built React dashboards with Google OAuth & WearPass marketplace flows, ran QA (27 Admin + 9 User bugs), and worked on the Billing / Payment Management System (Dec 3 – Dec 17, 2026)"
+      ]
+    },
+    {
+      "role": "Software Intern",
+      "company": "Explicate, Inc. (Expligence Technologies Pvt Ltd)",
+      "location": "Bangalore",
+      "period": "Sep 2025 – Dec 2025",
+      "certificate_url": "/credentials/expligence-2025.webp",
+      "cert_label": "Intern Certificate",
+      "paid": true,
+      "docs_on_request": true,
+      "focus_tags": ["Flutter (Android)", "WebSockets", "PHP Laravel", "MySQL", "REST APIs"],
+      "highlights": [
+        "Replaced a broken Flutter Pusher plugin with a custom WebSocket client (Chatify + Sanctum private channels) with typing indicators, read receipts, attachments, and a 3s polling fallback — eliminating a 3-second message delay across web and mobile",
+        "Refactored the booking flow across 5 service types (Grooming, Boarding, Daycare, Training, Veterinary) from employee-first to branch-based selection with customer branch search and 7 standardized Laravel API transformers (preserving employee selection for Walker bookings)",
+        "Built multi-file Pet Medical Reports (images, PDFs, videos) on Flutter and Laravel using a dedicated media collection with type validation, view/download gallery, and delete support"
+      ]
+    },
+    {
+      "role": "Python Full Stack Trainee",
+      "company": "PySpiders",
+      "location": "Bangalore",
+      "period": "Aug 2024 – Aug 2025",
+      "certificate_url": "/credentials/pyspiders-2025.webp",
+      "cert_label": "Course Cert #PYS25267",
+      "paid": false,
+      "docs_on_request": false,
+      "highlights": [
+        "Completed an intensive full-stack training program covering Python, Django, SQL, JavaScript, HTML, and CSS",
+        "Built ShopeSphere, a Django e-commerce platform with dynamic cart, order management, product filtering, and multi-step checkout",
+        "Built a responsive portfolio site and Shaadi.com / Netflix homepage clones using HTML, CSS, and JavaScript"
+      ]
+    }
+  ],
+  "featured_resume_projects": [
+    {
+      "title": "PetCare – Multi-Tenant Django SaaS Platform",
+      "period": "Jan 2026 – Present",
+      "stack": ["Django", "DRF", "Docker", "JWT", "PostgreSQL"],
+      "category": "Full-Stack",
+      "highlights": [
+        "Multi-tenant service-management platform with per-company data isolation and JWT/social authentication",
+        "Booking and scheduling engine, service catalog, user/pet profiles, employee management, and billing",
+        "Containerized with Docker and configured CI/CD pipeline for automated testing and deployment"
+      ]
+    },
+    {
+      "title": "App Rewarding – Web Application",
+      "period": "Apr 2025 – Jul 2025",
+      "stack": ["Django", "REST API", "JWT", "PythonAnywhere"],
+      "category": "Backend",
+      "highlights": [
+        "Role-based access control (RBAC) and REST API secured with JWT authentication",
+        "Drag-and-drop uploads, automated point calculation, and real-time analytics dashboard with 100% test coverage"
+      ]
+    },
+    {
+      "title": "Safeguarding Journeys – Driver Monitoring System",
+      "period": "Jan 2024 – May 2024",
+      "stack": ["Raspberry Pi", "Python", "OpenCV"],
+      "category": "Embedded/CV",
+      "highlights": [
+        "Raspberry Pi-based driver monitoring system achieving 97% accuracy in real-time fatigue detection",
+        "Integrated facial recognition, alcohol sensors, and GPS tracking into a single embedded safety-monitoring pipeline"
+      ]
+    }
+  ],
+  "publication": {
+    "title": "Safeguarding Journeys: Raspberry Pi's Intelligent Driver Monitoring",
+    "venue": "IEEE Xplore Digital Library — International Conference on Smart Systems",
+    "context": "B.Tech final-year project",
+    "media_feature": "Featured in Newspaper",
+    "newspaper_url": "",
+    "url": "https://ieeexplore.ieee.org/document/10561317"
+  },
+  "education": [
+    {
+      "degree": "B.Tech, Electronics & Communication Engineering",
+      "institution": "MITS Madanapalle",
+      "score": "CGPA: 8.88/10",
+      "year": "2024"
+    },
+    {
+      "degree": "Intermediate (PCM), BIEAP",
+      "institution": "Sri Chaitanya Junior College",
+      "score": "88.2%",
+      "year": "2020"
+    },
+    {
+      "degree": "Class X, ICSE",
+      "institution": "Bhuvanagiri Public School",
+      "score": "75%",
+      "year": "2018"
+    }
+  ],
+  "certifications": [
+    {
+      "title": "IEEE Xplore Research Publication Certificate",
+      "issuer": "IEEE — International Conference on Smart Systems",
+      "year": "2024",
+      "type": "Research Certificate",
+      "certificate_url": "https://drive.google.com/file/d/1kYsviDb0v9JdDFdUnnXHuhtTG0019nRk/view"
+    },
+    {
+      "title": "Machine Learning Internship (Dec 2023 – Apr 2024)",
+      "issuer": "AICTE & Slash Mark",
+      "year": "2024",
+      "type": "Internship (Offer Verified)",
+      "certificate_url": ""
+    },
+    {
+      "title": "Full Stack Development Internship (Jul–Aug 2023)",
+      "issuer": "AICL, Chennai · Cert #202307FL156",
+      "year": "2023",
+      "type": "Internship Certificate",
+      "certificate_url": "/credentials/aicl-fullstack-2023.webp"
+    },
+    {
+      "title": "30 Days Internship on Machine Learning (Jul–Aug 2022)",
+      "issuer": "Pantech E-Learning & APSSDC · Cert #PS-APSSDC-MLNTERN-1977",
+      "year": "2022",
+      "type": "Internship Certificate",
+      "certificate_url": "/credentials/pantech-ml-2022.webp"
+    }
+  ],
+  "verification_note": "Offer letters, stipend/payment vouchers, clearance form, and recommendation letter are kept strictly private and shared with verified recruiters upon request."
+}

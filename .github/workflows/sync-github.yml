@@ -1,0 +1,34 @@
+name: Weekly GitHub Repo Sync
+
+on:
+  schedule:
+    - cron: "0 3 * * 1" # Every Monday at 03:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Sync public GitHub repos
+        env:
+          GITHUB_USERNAME: Prashanthkoll
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python scripts/sync_github.py
+      - name: Commit updated data/projects.json if changed
+        run: |
+          if git diff --quiet data/projects.json; then
+            echo "No repo changes detected."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/projects.json
+          git commit -m "chore: auto-sync GitHub repositories"
+          git push

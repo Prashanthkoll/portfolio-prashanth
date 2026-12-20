@@ -1,0 +1,4 @@
+# Optional heavy dependencies for full LightRAG / Postgres production mode.
+# Install only when enabling USE_LIGHTRAG_LIB=true or PostgreSQL DATABASE_URL.
+lightrag-hku>=1.2.0
+psycopg[binary]>=3.2.0
