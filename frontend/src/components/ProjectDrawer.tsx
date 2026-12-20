@@ -103,7 +103,7 @@ export function ProjectDrawer({ project, onClose, onOpenArchitecture }: ProjectD
               {iframeSrc ? (
                 <iframe src={iframeSrc} title={project.title} className="aspect-video w-full" allowFullScreen />
               ) : (
-                <video src={project.video_url} controls preload="metadata" className="aspect-video w-full" />
+                <video src={project.video_url} controls controlsList="nodownload" disablePictureInPicture preload="metadata" className="aspect-video w-full" />
               )}
             </div>
           </div>

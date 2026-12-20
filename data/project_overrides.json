@@ -8,7 +8,7 @@
       "featured": true,
       "stack": ["Django", "Python", "PostgreSQL", "HTML/CSS", "JavaScript", "GitHub Actions"],
       "metrics": ["Live on Vercel", "CI test workflow"],
-      "video_url": "https://drive.google.com/file/d/1ha55iyyPh5krJDirHjctSZqjmko-cdpY/preview",
+      "video_url": "/media/shopesphere.mp4",
       "highlights": [
         "Modular Django architecture with dedicated auth (authent) and store (base) apps",
         "Dynamic cart, multi-step checkout, order management, and product filtering",
@@ -50,7 +50,7 @@
       "featured": true,
       "stack": ["Django 5.2", "DRF", "SQLite", "REST API", "Python"],
       "metrics": ["Concurrency safe", "IST timezone aware"],
-      "video_url": "https://drive.google.com/file/d/1h_akBFUYb7pEBP1b-GElJOWScOwAN-oU/preview",
+      "video_url": "/media/fitness-api.mp4",
       "highlights": [
         "Database-level locking prevents overbooking under concurrent class reservations",
         "Full IST (Asia/Kolkata) schedule handling, input validation, and structured logging",

@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { BadgeCheck, Download, ExternalLink, Lock, ShieldCheck, X } from "lucide-react";
+import { BadgeCheck, ExternalLink, Lock, ShieldCheck, X } from "lucide-react";
 import type { CertificationItem } from "../types";
 
 interface CredentialsSectionProps {
@@ -124,13 +124,6 @@ export function CredentialsSection({
                 <p className="font-mono text-[10px] text-zinc-400">{preview.issuer} · {preview.year}</p>
               </div>
               <div className="flex items-center gap-2">
-                <a
-                  href={preview.certificate_url}
-                  download
-                  className="inline-flex items-center gap-1.5 rounded-lg border border-zinc-700 px-3 py-1.5 text-xs text-zinc-200 hover:bg-zinc-800"
-                >
-                  <Download className="h-3.5 w-3.5" /> Save
-                </a>
                 <button
                   type="button"
                   onClick={() => setPreview(null)}

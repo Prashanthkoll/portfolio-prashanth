@@ -20,7 +20,14 @@ from .mailer import send_contact_notification
 from .rag_engine import rag_engine
 from .storage import contact_store, rate_limiter
 
-app = FastAPI(title="Kolla Prashanth Portfolio API", version="1.0.0")
+_is_prod = settings.app_env.lower() == "production"
+app = FastAPI(
+    title="Kolla Prashanth Portfolio API",
+    version="1.0.0",
+    docs_url=None if _is_prod else "/docs",
+    redoc_url=None if _is_prod else "/redoc",
+    openapi_url=None if _is_prod else "/openapi.json",
+)
 app.include_router(admin_router)
 
 app.add_middleware(

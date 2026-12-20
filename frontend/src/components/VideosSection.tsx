@@ -183,6 +183,8 @@ export function VideosSection({ videos, onOpenChat }: VideosSectionProps) {
                 <video
                   src={active.url}
                   controls
+                  controlsList="nodownload"
+                  disablePictureInPicture
                   autoPlay
                   playsInline
                   className="h-full w-full"

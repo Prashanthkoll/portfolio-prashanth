@@ -33,8 +33,8 @@
       "location": "Bangalore",
       "period": "Sep 2026 – Dec 2026",
       "last_working_day": "2026-12-17",
-      "certificate_url": "https://drive.google.com/file/d/1HCRPebiMaOlccQvKRqErFb8AdUecdws3/view",
-      "cert_label": "Intern Certificate",
+      "certificate_url": "/credentials/innovyx-2026.webp",
+      "cert_label": "Cert #ITL-PY26-QE9Y9P",
       "paid": true,
       "docs_on_request": true,
       "focus_tags": ["Flutter (Android)", "Django", "React", "LightRAG + pgvector", "Redis + Fast2SMS OTP"],
@@ -112,7 +112,7 @@
   ],
   "publication": {
     "title": "Safeguarding Journeys: Raspberry Pi's Intelligent Driver Monitoring",
-    "venue": "IEEE Xplore Digital Library — International Conference on Smart Systems",
+    "venue": "IEEE Xplore Digital Library — ICSSES-2024, SIT Tumakuru (May 2024)",
     "context": "B.Tech final-year project",
     "media_feature": "Featured in Newspaper",
     "newspaper_url": "",
@@ -140,11 +140,11 @@
   ],
   "certifications": [
     {
-      "title": "IEEE Xplore Research Publication Certificate",
-      "issuer": "IEEE — International Conference on Smart Systems",
+      "title": "IEEE ICSSES-2024 Research Presentation Certificate",
+      "issuer": "IEEE Bangalore Section · SIT Tumakuru (May 2024)",
       "year": "2024",
       "type": "Research Certificate",
-      "certificate_url": "https://drive.google.com/file/d/1kYsviDb0v9JdDFdUnnXHuhtTG0019nRk/view"
+      "certificate_url": "/credentials/ieee-icsses-2024.webp"
     },
     {
       "title": "Machine Learning Internship (Dec 2023 – Apr 2024)",

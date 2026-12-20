@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { Award, BadgeCheck, Briefcase, Download, ExternalLink, GraduationCap, Lock, ShieldCheck, X } from "lucide-react";
+import { Award, BadgeCheck, Briefcase, ExternalLink, GraduationCap, Lock, ShieldCheck, X } from "lucide-react";
 import type { Profile } from "../types";
 
 interface ExperienceSectionProps {
@@ -199,13 +199,6 @@ export function ExperienceSection({ profile, onRequestVerification }: Experience
                 <p className="font-mono text-[10px] text-zinc-400">{certPreview.subtitle}</p>
               </div>
               <div className="flex items-center gap-2">
-                <a
-                  href={certPreview.url}
-                  download
-                  className="inline-flex items-center gap-1.5 rounded-lg border border-zinc-700 px-3 py-1.5 text-xs text-zinc-200 hover:bg-zinc-800"
-                >
-                  <Download className="h-3.5 w-3.5" /> Save
-                </a>
                 <button
                   type="button"
                   onClick={() => setCertPreview(null)}
