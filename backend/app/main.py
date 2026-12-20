@@ -70,6 +70,7 @@ async def health(response: Response) -> dict:
         "status": "ok",
         "service": "portfolio-api",
         "env": settings.app_env,
+        "db": contact_store.backend_name(),
         "version": bundle.get("version", ""),
         "llm_provider": active_llm_provider(),
         "rag": rag_engine.stats(),
