@@ -1,8 +1,8 @@
 {
-  "username": "prashanthkoll",
-  "synced_at": "2026-12-20T09:18:02Z",
-  "github_repo_count": 19,
-  "total_repos": 21,
+  "username": "Prashanthkoll",
+  "synced_at": "2026-12-21T10:09:36Z",
+  "github_repo_count": 20,
+  "total_repos": 22,
   "projects": [
     {
       "id": "shopesphere_django",
@@ -641,6 +641,31 @@
       "architecture_key": "",
       "updated_at": "2024-10-13",
       "readme_excerpt": "# web2"
+    },
+    {
+      "id": "portfolio-prashanth",
+      "repo_name": "portfolio-prashanth",
+      "title": "Portfolio Prashanth",
+      "description": "",
+      "category": "AI & RAG",
+      "featured": false,
+      "is_fork": false,
+      "archived": false,
+      "language": "TypeScript",
+      "topics": [],
+      "stack": [
+        "TypeScript"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "url": "https://github.com/Prashanthkoll/portfolio-prashanth",
+      "homepage": "https://portfolio-prashanth-weld.vercel.app",
+      "video_url": "",
+      "highlights": [],
+      "metrics": [],
+      "architecture_key": "",
+      "updated_at": "2026-12-20",
+      "readme_excerpt": "# Kolla Prashanth — Full-Stack & AI Engineer Portfolio Modern dual-mode portfolio (`Hire Me` for recruiters ⇄ `Services` for freelance clients) featuring: - **All GitHub projects synced** (`scripts/sync_github.py`) + curated resume highlights (`PetCare`, `Safeguarding Journeys`) - **Interactive Architecture Inspector** (Reverse Proxy, LightRAG Pipeline, Multi-Tenant SaaS, IEEE CV Pipeline) - **LightRAG-style AI Chatbot** (`Ask Prashanth AI`) with hybrid Entity-Graph + BM25 retrieval, SSE streaming, citations, Gemini/OpenAI support, and zero-key offline fallback - **Command Palette (`Ctrl+K`)**, evidence-backed Skills Matrix, IEEE Xplore publication, demo video showcase, and dual-tab Contact / Quote form - **Production Reverse Proxy Stack** via Docker Compose + Nginx (TLS 1.2/1.3, Certbot, rate limits, security headers, SSE no-buffering, byte-range media streaming) ## Quick Start (Local Dev) 1. **Optional env setup:** ```bash cp .env.example .env # Add GEMINI_API_KEY (or OPENAI_API_KEY) for live LLM answers; works offline without keys. ``` 2. **Sync GitHub repos & build RAG index:** ```bash python scripts/sync_github.py python scripts/index_rag.py ``` 3. **Run Backend (FastAPI):**..."
     }
   ]
 }
