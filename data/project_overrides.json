@@ -129,9 +129,10 @@
     },
     "my-portfolio-html-css-js": {
       "title": "Portfolio Site (HTML/CSS/JS)",
-      "description": "Responsive personal portfolio built with vanilla HTML, CSS, and JavaScript.",
+      "description": "Early personal portfolio built with vanilla HTML, CSS, and JavaScript.",
       "category": "Frontend",
       "featured": false,
+      "homepage": "https://effulgent-treacle-55254a.netlify.app/",
       "stack": ["HTML", "CSS", "JavaScript"]
     },
     "daily_learning_updates": {
@@ -152,15 +153,19 @@
       "featured": false
     },
     "web3": {
-      "title": "Web UI Exercise 3",
+      "title": "Netflix Homepage Clone",
+      "description": "Early static HTML and CSS clone of the Netflix landing page UI.",
       "category": "Practice",
       "featured": false,
+      "homepage": "https://checkonce.netlify.app/",
       "stack": ["HTML", "CSS"]
     },
     "web2": {
-      "title": "Web UI Exercise 2",
+      "title": "Shaadi.com Homepage Clone",
+      "description": "Early static HTML and CSS clone of the Shaadi.com landing page UI.",
       "category": "Practice",
       "featured": false,
+      "homepage": "https://monumental-empanada-c6a516.netlify.app/",
       "stack": ["HTML", "CSS"]
     },
     "firstwebsite": {
