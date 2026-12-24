@@ -1,14 +1,14 @@
 {
-  "username": "Prashanthkoll",
-  "synced_at": "2026-12-21T10:09:36Z",
-  "github_repo_count": 20,
-  "total_repos": 22,
+  "username": "prashanthkoll",
+  "synced_at": "2026-12-22T15:20:48Z",
+  "github_repo_count": 21,
+  "total_repos": 23,
   "projects": [
     {
       "id": "shopesphere_django",
       "repo_name": "ShopeSphere_Django",
       "title": "ShopeSphere — Django E-Commerce Platform",
-      "description": "Full-stack Django e-commerce platform with authentication, dynamic cart, product filtering, order flow, demo-data seeding, and GitHub Actions CI.",
+      "description": "Modernized full-stack Django e-commerce platform with unified CartService, guest & signed-cookie Vercel cart persistence, responsive UI, and GitHub Actions CI.",
       "category": "Full-Stack",
       "featured": true,
       "is_fork": false,
@@ -29,16 +29,17 @@
       "homepage": "https://shope-sphere-django.vercel.app",
       "video_url": "/media/shopesphere.mp4",
       "highlights": [
-        "Modular Django architecture with dedicated auth (authent) and store (base) apps",
-        "Dynamic cart, multi-step checkout, order management, and product filtering",
-        "Custom management command (seed_data) and GitHub Actions CI running tests on every push/PR"
+        "Modular Django architecture (authent & base apps) with modernized responsive UI and search",
+        "Unified CartService supporting guest carts and signed-cookie mirroring for Vercel persistence",
+        "Automated base & authent test suites, seed_data CLI seeding, and GitHub Actions CI on push/PR"
       ],
       "metrics": [
         "Live on Vercel",
+        "Guest + Auth Cart",
         "CI test workflow"
       ],
       "architecture_key": "",
-      "updated_at": "2026-08-13",
+      "updated_at": "2026-12-22",
       "readme_excerpt": "# ShopeSphere ShopeSphere is a Django e-commerce app with product browsing, cart/checkout, order flow, and its own authentication (`authent`) app. ## Project structure ``` ShopeSphere/ ├── authent/ # registration, login, profile ├── base/ # products, cart, checkout, orders │ └── management/commands/seed_data.py # demo-data seeding command ├── myproject/ # settings, root urls, wsgi/asgi ├── static/ # css, js, images (source, pre-collectstatic) │ └── images/default.png # placeholder product image ├── templates/ # shared base templates (nav, footer, main) ├── db.sqlite3 # local-only database (see Database section) ├── manage.py ├── requirements.txt ├── .gitignore └── .github/workflows/django-tests.yml # CI: runs the test suite on every push/PR ``` ## Local development ```bash python -m venv venv source venv/bin/activate # venv\\Scripts\\activate on Windows pip install -r requirements.txt cp .env.example .env # then edit .env, or just export the vars python manage.py migrate python manage.py runserver ``` ## Seeding demo data A fresh database (especially a new Postgres one for production) starts empty. `base/management/commands/seed_data.py` adds sample catalog data so there's something..."
     },
     {
@@ -643,6 +644,31 @@
       "readme_excerpt": "# web2"
     },
     {
+      "id": "tomato-live",
+      "repo_name": "tomato-live",
+      "title": "Tomato Live",
+      "description": "",
+      "category": "Backend",
+      "featured": false,
+      "is_fork": false,
+      "archived": false,
+      "language": "TypeScript",
+      "topics": [],
+      "stack": [
+        "TypeScript"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "url": "https://github.com/Prashanthkoll/tomato-live",
+      "homepage": "",
+      "video_url": "",
+      "highlights": [],
+      "metrics": [],
+      "architecture_key": "",
+      "updated_at": "2026-12-22",
+      "readme_excerpt": "# Tomato Live — Order Dispatch & Live Tracking Backend Backend service for city-scale food delivery: idempotent orders, strict state machine, high-frequency rider GPS ingestion, async race-safe dispatch queue, real-time SSE tracking with live ETA, HMAC-signed payment webhooks, and grounded AI support. > **Live Control-Room Dashboard:** `GET /dashboard` (interactive city map, SSE tracker, HMAC webhook tester, 5x race button & AI support chat) > **Interactive OpenAPI Docs:** `GET /docs` (OpenAPI 3.1 JSON at `/docs/json`) > **Architecture Walkthrough:** See [ARCHITECTURE.md](./ARCHITECTURE.md) ## Quick Start ```bash npm install cp .env.example .env npm run dev # Starts on http://localhost:3000 ``` Production build: ```bash npm run build npm start ``` Tests & Load Simulator: ```bash npm test # Integration & dispatch race test suite (Vitest) npm run simulate # Spawns 100 moving riders & 300 orders; verifies 0 double assigns ``` ## API Contract | Method | Endpoint | Auth | Purpose | | --- | --- | --- | --- | | `POST` | `/api/auth/register` | Public | Register (`customer`, `restaurant`, `rider`, `admin`) | | `POST` | `/api/auth/login` | Public | Obtain JWT token | | `POST` |..."
+    },
+    {
       "id": "portfolio-prashanth",
       "repo_name": "portfolio-prashanth",
       "title": "Portfolio Prashanth",
@@ -664,7 +690,7 @@
       "highlights": [],
       "metrics": [],
       "architecture_key": "",
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-22",
       "readme_excerpt": "# Kolla Prashanth — Full-Stack & AI Engineer Portfolio Modern dual-mode portfolio (`Hire Me` for recruiters ⇄ `Services` for freelance clients) featuring: - **All GitHub projects synced** (`scripts/sync_github.py`) + curated resume highlights (`PetCare`, `Safeguarding Journeys`) - **Interactive Architecture Inspector** (Reverse Proxy, LightRAG Pipeline, Multi-Tenant SaaS, IEEE CV Pipeline) - **LightRAG-style AI Chatbot** (`Ask Prashanth AI`) with hybrid Entity-Graph + BM25 retrieval, SSE streaming, citations, Gemini/OpenAI support, and zero-key offline fallback - **Command Palette (`Ctrl+K`)**, evidence-backed Skills Matrix, IEEE Xplore publication, demo video showcase, and dual-tab Contact / Quote form - **Production Reverse Proxy Stack** via Docker Compose + Nginx (TLS 1.2/1.3, Certbot, rate limits, security headers, SSE no-buffering, byte-range media streaming) ## Quick Start (Local Dev) 1. **Optional env setup:** ```bash cp .env.example .env # Add GEMINI_API_KEY (or OPENAI_API_KEY) for live LLM answers; works offline without keys. ``` 2. **Sync GitHub repos & build RAG index:** ```bash python scripts/sync_github.py python scripts/index_rag.py ``` 3. **Run Backend (FastAPI):**..."
     }
   ]

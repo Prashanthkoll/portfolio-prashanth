@@ -5,11 +5,11 @@
       "id": "demo-shopesphere",
       "title": "ShopeSphere — Django E-Commerce Demo",
       "category": "Full-Stack",
-      "duration": "",
+      "duration": "1:06",
       "url": "/media/shopesphere.mp4",
-      "poster": "",
+      "poster": "/media/shopesphere-poster.webp",
       "related_skills": ["Django", "Python", "HTML", "CSS", "JavaScript"],
-      "description": "End-to-end walkthrough of authentication, product catalog, cart, checkout, and order flow.",
+      "description": "Narrated desktop & mobile walkthrough of the modernized UI: catalog filters, AJAX cart, signed-cookie persistence, 3-step checkout, order confirmation, and mobile view.",
       "published": true
     },
     {

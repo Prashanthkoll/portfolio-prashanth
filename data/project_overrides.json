@@ -3,16 +3,16 @@
   "repos": {
     "shopesphere_django": {
       "title": "ShopeSphere — Django E-Commerce Platform",
-      "description": "Full-stack Django e-commerce platform with authentication, dynamic cart, product filtering, order flow, demo-data seeding, and GitHub Actions CI.",
+      "description": "Modernized full-stack Django e-commerce platform with unified CartService, guest & signed-cookie Vercel cart persistence, responsive UI, and GitHub Actions CI.",
       "category": "Full-Stack",
       "featured": true,
       "stack": ["Django", "Python", "PostgreSQL", "HTML/CSS", "JavaScript", "GitHub Actions"],
-      "metrics": ["Live on Vercel", "CI test workflow"],
+      "metrics": ["Live on Vercel", "Guest + Auth Cart", "CI test workflow"],
       "video_url": "/media/shopesphere.mp4",
       "highlights": [
-        "Modular Django architecture with dedicated auth (authent) and store (base) apps",
-        "Dynamic cart, multi-step checkout, order management, and product filtering",
-        "Custom management command (seed_data) and GitHub Actions CI running tests on every push/PR"
+        "Modular Django architecture (authent & base apps) with modernized responsive UI and search",
+        "Unified CartService supporting guest carts and signed-cookie mirroring for Vercel persistence",
+        "Automated base & authent test suites, seed_data CLI seeding, and GitHub Actions CI on push/PR"
       ]
     },
     "habot-booking-api": {
