@@ -7,19 +7,20 @@ interface HeroProps {
   mode: AudienceMode;
   totalProjects: number;
   githubRepos: number;
+  liveProjects: number;
   onOpenChat: () => void;
   onOpenResume: () => void;
   onJumpContact: (tab: "hiring" | "service") => void;
 }
 
-export function Hero({ profile, mode, totalProjects, githubRepos, onOpenChat, onOpenResume, onJumpContact }: HeroProps) {
+export function Hero({ profile, mode, totalProjects, githubRepos, liveProjects, onOpenChat, onOpenResume, onJumpContact }: HeroProps) {
   const isRecruiter = mode === "recruiter";
 
   const metrics = [
     { label: "Paid Internships", value: "2" },
     { label: "Synced Projects", value: `${totalProjects}` },
     { label: "GitHub Public Repos", value: `${githubRepos}+` },
-    { label: "CV Fatigue Accuracy", value: "97%" },
+    { label: "Live Deployed Apps", value: `${liveProjects}` },
   ];
 
   return (

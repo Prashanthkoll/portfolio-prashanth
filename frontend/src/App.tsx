@@ -146,6 +146,9 @@ export default function App() {
           mode={mode}
           totalProjects={bundle.projects_meta.total_repos}
           githubRepos={bundle.projects_meta.github_repo_count}
+          liveProjects={
+            bundle.projects.filter((p) => Boolean(p.homepage) && !p.homepage.includes("ieeexplore.org")).length
+          }
           onOpenChat={() => setChatOpen(true)}
           onOpenResume={() => setResumeOpen(true)}
           onJumpContact={jumpContact}
